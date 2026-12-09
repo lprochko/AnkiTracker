@@ -271,10 +271,11 @@
     },
     {
       "date": "2026-12-09",
-      "cards": 49,
-      "time_ms": 955690,
+      "cards": 67,
+      "time_ms": 1295105,
       "decks": [
         "Comptia\u001fCysa+\u001fChapter 01: Today's Cybersecurity Analyst",
+        "Comptia\u001fCysa+\u001fReview\u001fChapter 03: Malicious Activity",
         "Comptia\u001fCysa+\u001fReview\u001fChapter 02: System and Network Architecture"
       ]
     }

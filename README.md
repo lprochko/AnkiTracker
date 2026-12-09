@@ -14,18 +14,19 @@ A custom Python integration that automatically tracks my daily [Anki](https://ap
 | Deck | Cards | Time |
 |------|-------|------|
 | ComptiaCysa+Chapter 01: Today's Cybersecurity Analyst | 48 | 15 min |
-| ComptiaCysa+ReviewChapter 02: System and Network Architecture | 1 | 1 min |
-| **Total** | **49** | **16 min** |
+| ComptiaCysa+ReviewChapter 03: Malicious Activity | 12 | 4 min |
+| ComptiaCysa+ReviewChapter 02: System and Network Architecture | 7 | 2 min |
+| **Total** | **67** | **22 min** |
 
 ### All-time
 - Total sessions: 29
-- Total cards reviewed: 4,837
-- Total time studied: 30.1 hrs
+- Total cards reviewed: 4,855
+- Total time studied: 30.2 hrs
 
 ### Session history
 | Date | Cards | Time |
 |------|-------|------|
-| 2026-12-09 | 49 | 0.3 hrs |
+| 2026-12-09 | 67 | 0.4 hrs |
 | 2026-09-30 | 1 | 0.0 hrs |
 | 2026-09-29 | 47 | 0.3 hrs |
 | 2026-09-27 | 154 | 1.1 hrs |

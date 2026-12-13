@@ -278,6 +278,15 @@
         "Comptia\u001fCysa+\u001fReview\u001fChapter 03: Malicious Activity",
         "Comptia\u001fCysa+\u001fReview\u001fChapter 02: System and Network Architecture"
       ]
+    },
+    {
+      "date": "2026-12-13",
+      "cards": 42,
+      "time_ms": 1379777,
+      "decks": [
+        "Comptia\u001fCysa+\u001fReview\u001fChapter 05: Reconnaissance and Intelligence Gathering",
+        "Comptia\u001fCysa+\u001fReview\u001fChapter 04: Threat Intelligence"
+      ]
     }
   ]
 }

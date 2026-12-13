@@ -8,24 +8,24 @@ A custom Python integration that automatically tracks my daily [Anki](https://ap
 ⬜⬜⬜⬜⬜⬜⬜
 ⬜⬜⬜⬜⬜⬜⬜
 ⬜⬜⬜⬜⬜⬜⬜
-⬜⬜⬜⬜⬜⬜🟩
+⬜⬜🟩⬜⬜⬜🟩
 
-### Today — Wed Dec 9, 2026
+### Today — Sun Dec 13, 2026
 | Deck | Cards | Time |
 |------|-------|------|
-| ComptiaCysa+Chapter 01: Today's Cybersecurity Analyst | 48 | 15 min |
-| ComptiaCysa+ReviewChapter 03: Malicious Activity | 12 | 4 min |
-| ComptiaCysa+ReviewChapter 02: System and Network Architecture | 7 | 2 min |
-| **Total** | **67** | **22 min** |
+| ComptiaCysa+ReviewChapter 05: Reconnaissance and Intelligence Gathering | 40 | 21 min |
+| ComptiaCysa+ReviewChapter 04: Threat Intelligence | 2 | 2 min |
+| **Total** | **42** | **23 min** |
 
 ### All-time
-- Total sessions: 29
-- Total cards reviewed: 4,855
-- Total time studied: 30.2 hrs
+- Total sessions: 30
+- Total cards reviewed: 4,897
+- Total time studied: 30.6 hrs
 
 ### Session history
 | Date | Cards | Time |
 |------|-------|------|
+| 2026-12-13 | 42 | 0.4 hrs |
 | 2026-12-09 | 67 | 0.4 hrs |
 | 2026-09-30 | 1 | 0.0 hrs |
 | 2026-09-29 | 47 | 0.3 hrs |

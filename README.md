@@ -13,19 +13,20 @@ A custom Python integration that automatically tracks my daily [Anki](https://ap
 ### Today — Sun Dec 13, 2026
 | Deck | Cards | Time |
 |------|-------|------|
+| ComptiaCysa+ReviewChapter 06: Designing a Vulnerbility Managment Program | 64 | 44 min |
 | ComptiaCysa+ReviewChapter 05: Reconnaissance and Intelligence Gathering | 40 | 21 min |
 | ComptiaCysa+ReviewChapter 04: Threat Intelligence | 2 | 2 min |
-| **Total** | **42** | **23 min** |
+| **Total** | **106** | **67 min** |
 
 ### All-time
 - Total sessions: 30
-- Total cards reviewed: 4,897
-- Total time studied: 30.6 hrs
+- Total cards reviewed: 4,961
+- Total time studied: 31.3 hrs
 
 ### Session history
 | Date | Cards | Time |
 |------|-------|------|
-| 2026-12-13 | 42 | 0.4 hrs |
+| 2026-12-13 | 106 | 1.1 hrs |
 | 2026-12-09 | 67 | 0.4 hrs |
 | 2026-09-30 | 1 | 0.0 hrs |
 | 2026-09-29 | 47 | 0.3 hrs |

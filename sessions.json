@@ -281,9 +281,10 @@
     },
     {
       "date": "2026-12-13",
-      "cards": 42,
-      "time_ms": 1379777,
+      "cards": 106,
+      "time_ms": 4028815,
       "decks": [
+        "Comptia\u001fCysa+\u001fReview\u001fChapter 06: Designing a Vulnerbility Managment Program",
         "Comptia\u001fCysa+\u001fReview\u001fChapter 05: Reconnaissance and Intelligence Gathering",
         "Comptia\u001fCysa+\u001fReview\u001fChapter 04: Threat Intelligence"
       ]

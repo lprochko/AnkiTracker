@@ -288,6 +288,16 @@
         "Comptia\u001fCysa+\u001fReview\u001fChapter 05: Reconnaissance and Intelligence Gathering",
         "Comptia\u001fCysa+\u001fReview\u001fChapter 04: Threat Intelligence"
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "cards": 83,
+      "time_ms": 2898640,
+      "decks": [
+        "Comptia\u001fCysa+\u001fReview\u001fChapter 10: Incident Detection and Analysis",
+        "Comptia\u001fCysa+\u001fReview\u001fChapter 11: Containment,Eradication and Recover",
+        "Comptia\u001fCysa+\u001fReview\u001fChapter 06: Designing a Vulnerbility Managment Program"
+      ]
     }
   ]
 }

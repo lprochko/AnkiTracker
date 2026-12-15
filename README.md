@@ -8,24 +8,25 @@ A custom Python integration that automatically tracks my daily [Anki](https://ap
 ⬜⬜⬜⬜⬜⬜⬜
 ⬜⬜⬜⬜⬜⬜⬜
 ⬜⬜⬜⬜⬜⬜⬜
-⬜⬜🟩⬜⬜⬜🟩
+🟩⬜⬜⬜🟩⬜🟩
 
-### Today — Sun Dec 13, 2026
+### Today — Tue Dec 15, 2026
 | Deck | Cards | Time |
 |------|-------|------|
-| ComptiaCysa+ReviewChapter 06: Designing a Vulnerbility Managment Program | 64 | 44 min |
-| ComptiaCysa+ReviewChapter 05: Reconnaissance and Intelligence Gathering | 40 | 21 min |
-| ComptiaCysa+ReviewChapter 04: Threat Intelligence | 2 | 2 min |
-| **Total** | **106** | **67 min** |
+| ComptiaCysa+ReviewChapter 10: Incident Detection and Analysis | 56 | 32 min |
+| ComptiaCysa+ReviewChapter 11: Containment,Eradication and Recover | 16 | 12 min |
+| ComptiaCysa+ReviewChapter 06: Designing a Vulnerbility Managment Program | 11 | 4 min |
+| **Total** | **83** | **48 min** |
 
 ### All-time
-- Total sessions: 30
-- Total cards reviewed: 4,961
-- Total time studied: 31.3 hrs
+- Total sessions: 31
+- Total cards reviewed: 5,044
+- Total time studied: 32.1 hrs
 
 ### Session history
 | Date | Cards | Time |
 |------|-------|------|
+| 2026-12-15 | 83 | 0.8 hrs |
 | 2026-12-13 | 106 | 1.1 hrs |
 | 2026-12-09 | 67 | 0.4 hrs |
 | 2026-09-30 | 1 | 0.0 hrs |
@@ -55,7 +56,6 @@ A custom Python integration that automatically tracks my daily [Anki](https://ap
 | 2026-03-18 | 141 | 0.9 hrs |
 | 2026-03-14 | 136 | 0.9 hrs |
 | 2026-03-02 | 333 | 1.9 hrs |
-| 2026-03-01 | 573 | 3.1 hrs |
 
 ---
 *Auto-updated by [ankitracker](https://github.com/KoSGHOST7S/AnkiTracker)*

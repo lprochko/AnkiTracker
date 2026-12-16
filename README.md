@@ -13,20 +13,22 @@ A custom Python integration that automatically tracks my daily [Anki](https://ap
 ### Today — Tue Dec 15, 2026
 | Deck | Cards | Time |
 |------|-------|------|
+| ComptiaCysa+ReviewChapter 11: Containment,Eradication and Recover | 63 | 47 min |
 | ComptiaCysa+ReviewChapter 10: Incident Detection and Analysis | 56 | 32 min |
-| ComptiaCysa+ReviewChapter 11: Containment,Eradication and Recover | 16 | 12 min |
+| ComptiaCysa+ReviewChapter 12: Resporting and Communication | 56 | 29 min |
+| ComptiaCysa+ReviewChapter 13: Performing Forensic Analysis and Techniques for Incident Response | 41 | 19 min |
 | ComptiaCysa+ReviewChapter 06: Designing a Vulnerbility Managment Program | 11 | 4 min |
-| **Total** | **83** | **48 min** |
+| **Total** | **227** | **131 min** |
 
 ### All-time
 - Total sessions: 31
-- Total cards reviewed: 5,044
-- Total time studied: 32.1 hrs
+- Total cards reviewed: 5,188
+- Total time studied: 33.5 hrs
 
 ### Session history
 | Date | Cards | Time |
 |------|-------|------|
-| 2026-12-15 | 83 | 0.8 hrs |
+| 2026-12-15 | 227 | 2.2 hrs |
 | 2026-12-13 | 106 | 1.1 hrs |
 | 2026-12-09 | 67 | 0.4 hrs |
 | 2026-09-30 | 1 | 0.0 hrs |

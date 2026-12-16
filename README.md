@@ -2,32 +2,30 @@
 
 A custom Python integration that automatically tracks my daily [Anki](https://apps.ankiweb.net/) flashcard sessions and commits the stats here after every study session. Built with a Python script that reads directly from Anki's SQLite database and a custom Anki add-on that triggers it on close — no manual steps required.
 
-**Streak:** 🔥 1 day
+**Streak:** 🔥 2 days
 
 ### Last 28 days
 ⬜⬜⬜⬜⬜⬜⬜
 ⬜⬜⬜⬜⬜⬜⬜
-⬜⬜⬜⬜⬜⬜⬜
-🟩⬜⬜⬜🟩⬜🟩
+⬜⬜⬜⬜⬜⬜🟩
+⬜⬜⬜🟩⬜🟩🟩
 
-### Today — Tue Dec 15, 2026
+### Today — Wed Dec 16, 2026
 | Deck | Cards | Time |
 |------|-------|------|
-| ComptiaCysa+ReviewChapter 11: Containment,Eradication and Recover | 63 | 47 min |
-| ComptiaCysa+ReviewChapter 10: Incident Detection and Analysis | 56 | 32 min |
-| ComptiaCysa+ReviewChapter 12: Resporting and Communication | 56 | 29 min |
-| ComptiaCysa+ReviewChapter 13: Performing Forensic Analysis and Techniques for Incident Response | 41 | 19 min |
-| ComptiaCysa+ReviewChapter 06: Designing a Vulnerbility Managment Program | 11 | 4 min |
-| **Total** | **227** | **131 min** |
+| ComptiaCysa+ReviewChapter 03: Malicious Activity | 17 | 11 min |
+| ComptiaCysa+ReviewChapter 02: System and Network Architecture | 12 | 9 min |
+| **Total** | **29** | **21 min** |
 
 ### All-time
-- Total sessions: 31
-- Total cards reviewed: 5,188
-- Total time studied: 33.5 hrs
+- Total sessions: 32
+- Total cards reviewed: 5,217
+- Total time studied: 33.8 hrs
 
 ### Session history
 | Date | Cards | Time |
 |------|-------|------|
+| 2026-12-16 | 29 | 0.3 hrs |
 | 2026-12-15 | 227 | 2.2 hrs |
 | 2026-12-13 | 106 | 1.1 hrs |
 | 2026-12-09 | 67 | 0.4 hrs |
@@ -57,7 +55,6 @@ A custom Python integration that automatically tracks my daily [Anki](https://ap
 | 2026-03-19 | 152 | 0.9 hrs |
 | 2026-03-18 | 141 | 0.9 hrs |
 | 2026-03-14 | 136 | 0.9 hrs |
-| 2026-03-02 | 333 | 1.9 hrs |
 
 ---
 *Auto-updated by [ankitracker](https://github.com/KoSGHOST7S/AnkiTracker)*

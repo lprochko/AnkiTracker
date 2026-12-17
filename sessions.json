@@ -309,6 +309,17 @@
         "Comptia\u001fCysa+\u001fReview\u001fChapter 03: Malicious Activity",
         "Comptia\u001fCysa+\u001fReview\u001fChapter 02: System and Network Architecture"
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "cards": 72,
+      "time_ms": 1660653,
+      "decks": [
+        "Comptia\u001fCysa+\u001fReview\u001fChapter 11: Containment,Eradication and Recover",
+        "Comptia\u001fCysa+\u001fReview\u001fChapter 13: Performing Forensic Analysis and Techniques for Incident Response",
+        "Comptia\u001fCysa+\u001fReview\u001fChapter 12: Resporting and Communication",
+        "Comptia\u001fCysa+\u001fReview\u001fChapter 10: Incident Detection and Analysis"
+      ]
     }
   ]
 }

@@ -13,21 +13,29 @@ A custom Python integration that automatically tracks my daily [Anki](https://ap
 ### Today — Thu Dec 17, 2026
 | Deck | Cards | Time |
 |------|-------|------|
-| ComptiaCysa+ReviewChapter 11: Containment,Eradication and Recover | 25 | 12 min |
-| ComptiaCysa+ReviewChapter 13: Performing Forensic Analysis and Techniques for Incident Response | 24 | 6 min |
-| ComptiaCysa+ReviewChapter 12: Resporting and Communication | 21 | 9 min |
+| ComptiaCysa+ReviewChapter 11: Containment,Eradication and Recover | 32 | 15 min |
+| ComptiaCysa+ReviewChapter 13: Performing Forensic Analysis and Techniques for Incident Response | 28 | 7 min |
+| ComptiaCysa+ReviewChapter 12: Resporting and Communication | 22 | 10 min |
+| ComptiaCysa+ReviewChapter 06: Designing a Vulnerbility Managment Program | 15 | 7 min |
+| ComptiaCysa+ReviewChapter 02: System and Network Architecture | 10 | 6 min |
+| ComptiaCysa+ReviewChapter 05: Reconnaissance and Intelligence Gathering | 10 | 5 min |
+| ComptiaCysa+ReviewChapter 04: Threat Intelligence | 9 | 6 min |
+| ComptiaCysa+ReviewChapter 07: Analyzing Vulnerability Scans | 8 | 5 min |
+| ComptiaCysa+ReviewChapter 08: Responding to vulnerbilites | 7 | 2 min |
+| ComptiaCysa+ReviewChapter 03: Malicious Activity | 5 | 4 min |
+| ComptiaCysa+ReviewChapter 09:Building an Incident Response Program | 5 | 4 min |
 | ComptiaCysa+ReviewChapter 10: Incident Detection and Analysis | 2 | 1 min |
-| **Total** | **72** | **28 min** |
+| **Total** | **153** | **69 min** |
 
 ### All-time
 - Total sessions: 33
-- Total cards reviewed: 5,289
-- Total time studied: 34.3 hrs
+- Total cards reviewed: 5,370
+- Total time studied: 35.0 hrs
 
 ### Session history
 | Date | Cards | Time |
 |------|-------|------|
-| 2026-12-17 | 72 | 0.5 hrs |
+| 2026-12-17 | 153 | 1.2 hrs |
 | 2026-12-16 | 29 | 0.3 hrs |
 | 2026-12-15 | 227 | 2.2 hrs |
 | 2026-12-13 | 106 | 1.1 hrs |

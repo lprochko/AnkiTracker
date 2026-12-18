@@ -312,12 +312,20 @@
     },
     {
       "date": "2026-12-17",
-      "cards": 72,
-      "time_ms": 1660653,
+      "cards": 153,
+      "time_ms": 4165852,
       "decks": [
         "Comptia\u001fCysa+\u001fReview\u001fChapter 11: Containment,Eradication and Recover",
         "Comptia\u001fCysa+\u001fReview\u001fChapter 13: Performing Forensic Analysis and Techniques for Incident Response",
         "Comptia\u001fCysa+\u001fReview\u001fChapter 12: Resporting and Communication",
+        "Comptia\u001fCysa+\u001fReview\u001fChapter 06: Designing a Vulnerbility Managment Program",
+        "Comptia\u001fCysa+\u001fReview\u001fChapter 02: System and Network Architecture",
+        "Comptia\u001fCysa+\u001fReview\u001fChapter 05: Reconnaissance and Intelligence Gathering",
+        "Comptia\u001fCysa+\u001fReview\u001fChapter 04: Threat Intelligence",
+        "Comptia\u001fCysa+\u001fReview\u001fChapter 07: Analyzing Vulnerability Scans",
+        "Comptia\u001fCysa+\u001fReview\u001fChapter 08: Responding to vulnerbilites",
+        "Comptia\u001fCysa+\u001fReview\u001fChapter 03: Malicious Activity",
+        "Comptia\u001fCysa+\u001fReview\u001fChapter 09:Building an Incident Response Program",
         "Comptia\u001fCysa+\u001fReview\u001fChapter 10: Incident Detection and Analysis"
       ]
     }
